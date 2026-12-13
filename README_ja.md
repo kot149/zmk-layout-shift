@@ -1,7 +1,7 @@
 # ZMK Layout Shiftモジュール
 
-[![ZMK v0.3](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-03.yml/badge.svg?branch=v2)](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-03.yml)
-[![ZMK v0.4](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-04.yml/badge.svg?branch=v2)](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-04.yml)
+[![ZMK v0.3](https://github.com/kot149/zmk-layout-shift/actions/workflows/upstream-zmk-03.yml/badge.svg?branch=v2)](https://github.com/kot149/zmk-layout-shift/actions/workflows/upstream-zmk-03.yml)
+[![ZMK v0.4](https://github.com/kot149/zmk-layout-shift/actions/workflows/upstream-zmk-04.yml/badge.svg?branch=v2)](https://github.com/kot149/zmk-layout-shift/actions/workflows/upstream-zmk-04.yml)
 
 [[English](README.md)/日本語]
 
