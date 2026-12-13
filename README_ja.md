@@ -1,5 +1,8 @@
 # ZMK Layout Shiftモジュール
 
+[![ZMK v0.3](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-03.yml/badge.svg?branch=v2)](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-03.yml)
+[![ZMK v0.4](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-04.yml/badge.svg?branch=v2)](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-04.yml)
+
 [[English](README.md)/日本語]
 
 このモジュールは、主にOSがJIS配列などの非USレイアウトに設定されている場合のキーコードの相違を解消することを目的として、実行時にキーボードレイアウトを動的に切り替える機能を提供します。

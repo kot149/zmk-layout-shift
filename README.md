@@ -1,5 +1,8 @@
 # ZMK Layout Shift Module
 
+[![ZMK v0.3](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-03.yml/badge.svg?branch=v2)](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-03.yml)
+[![ZMK v0.4](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-04.yml/badge.svg?branch=v2)](https://github.com/kot149/zmk-layout-shift/actions/workflows/test-zmk-04.yml)
+
 [ English / [日本語](README_ja.md) ]
 
 This module provides a mechanism to dynamically shift keyboard layouts at runtime, primarily intended to solve discrepancies when an OS is configured for a non-US layout (e.g., JIS).
