@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   tests:
-    uses: ./.github/workflows/run-tests.yml
+    uses: $/.github/workflows/run-tests.yml
     with:
       module-ref: ${{ inputs.module-ref || 'v2' }}
       zmk-version: "0.4"
